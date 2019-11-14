@@ -1,8 +1,8 @@
 ### install adb tools
 ```
-ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"\n
-brew cask install android-platform-tools\n
-adb kill-server ; adb devices\n
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+brew cask install android-platform-tools
+adb kill-server ; adb devices
 ```
 
 ### install androidviewclient using PIP
