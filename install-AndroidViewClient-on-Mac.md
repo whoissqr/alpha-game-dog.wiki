@@ -8,12 +8,13 @@ adb kill-server ; adb devices\n
 ### install androidviewclient using PIP
 ```
 pip install androidviewclient
+pip install Pillow
 ```
 
 ### try the examples to verify installation
 ```
 git clone https://github.com/dtmilano/AndroidViewClient
-export ANDROID_VIEW_CLIENT_HOME=/Users/chaoshi/Documents/demo/playground/AndroidViewClient
+export ANDROID_VIEW_CLIENT_HOME=/.../.../AndroidViewClient
 cd examples
 python check-import.py
 python dump-simple.py
